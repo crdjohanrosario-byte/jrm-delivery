@@ -1,0 +1,22 @@
+JRM DELIVERY - PWA piloto
+
+CONTENIDO
+- index.html: aplicación web adaptable.
+- manifest.webmanifest: configuración instalable.
+- sw.js: caché básica para abrir la app y consultar pantallas sin conexión después de la primera carga.
+- icon.svg: icono.
+
+PUBLICACIÓN GRATUITA
+1. Crear una cuenta en GitHub.
+2. Crear un repositorio público nuevo llamado jrm-delivery.
+3. Subir los cuatro archivos a la raíz del repositorio.
+4. En Settings > Pages, elegir Deploy from a branch, seleccionar main y /(root), y guardar.
+5. Esperar la URL que GitHub Pages muestre. Esa URL HTTPS se puede compartir.
+6. En Android abrir la URL con Chrome > menú ⋮ > Añadir a pantalla de inicio / Instalar aplicación. En iPhone abrir en Safari > Compartir > Añadir a pantalla de inicio.
+
+LIMITACIONES IMPORTANTES
+- El modo offline es caché de la interfaz; los datos quedan en el almacenamiento local del navegador del dispositivo.
+- No hay sincronización entre usuarios, servidor de pedidos, autenticación, pagos, mapa en vivo, notificaciones ni asignación automática de repartidores.
+- El panel de gestión es una demostración local, sin protección. No introducir datos reales sensibles.
+- El catálogo/precios son ejemplos y los comercios no están afiliados.
+- Para operar públicamente se necesita backend/base de datos con reglas de seguridad, cuentas y roles, privacidad, términos, operación de pagos y canal de notificaciones. El hosting estático gratuito no resuelve esas funciones.
