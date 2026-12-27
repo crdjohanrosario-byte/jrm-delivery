@@ -1,0 +1,11 @@
+{
+  "name": "JRM DELIVERY",
+  "short_name": "JRM Delivery",
+  "description": "Pedidos y entregas en Sánchez Ramírez",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f6",
+  "theme_color": "#14212b",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
